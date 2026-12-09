@@ -1,6 +1,7 @@
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+import seaborn as sns
 
 df = pd.read_csv("winequality-data.csv")
 
@@ -57,4 +58,9 @@ plt.show()
 
 plt.boxplot([df_quality_1["alcohol"], df_quality_2["alcohol"], df_quality_3["alcohol"], df_quality_4["alcohol"], df_quality_5["alcohol"], df_quality_6["alcohol"], df_quality_7["alcohol"], df_quality_8["alcohol"], df_quality_9["alcohol"], df_quality_10["alcohol"]])
 plt.title("Alcohol by Quality")
+plt.show()
+
+
+matrix = df.corr(method="spearman",numeric_only=True)
+sns.heatmap(matrix, cmap="coolwarm", annot=True)
 plt.show()
