@@ -2,6 +2,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import seaborn as sns
+import scipy
 
 df = pd.read_csv("winequality-data.csv")
 
@@ -61,6 +62,10 @@ plt.title("Alcohol by Quality")
 plt.show()
 
 
-matrix = df.corr(method="spearman",numeric_only=True)
+matrix = df.corr(method="spearman", numeric_only=True)
 sns.heatmap(matrix, cmap="coolwarm", annot=True)
+plt.show()
+
+p_matrix = pd.DataFrame(scipy.stats.spearmanr(df).pvalue, index=df.columns, columns=df.columns)
+sns.heatmap(p_matrix, cmap="coolwarm", annot=True)
 plt.show()
