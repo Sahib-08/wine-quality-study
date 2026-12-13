@@ -14,3 +14,7 @@
 
 ## Dataset link
 - https://www.kaggle.com/c/uci-wine-quality-dataset
+
+## Who did what
+- Code: Sahib Farzaliyev
+- Paper: Sahib Farzaliyev
