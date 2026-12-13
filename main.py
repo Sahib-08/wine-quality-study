@@ -72,6 +72,10 @@ plt.title("Alcohol by Quality")
 plt.savefig(snakemake.output.alcohol)
 plt.show()
 
+print(df_quality_3["alcohol"].mean())
+print(df_quality_5["alcohol"].mean())
+print(df_quality_9["alcohol"].mean())
+
 print(len(df))
 print(len(df_quality_3))
 print(len(df_quality_4))
