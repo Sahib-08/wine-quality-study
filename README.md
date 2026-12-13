@@ -11,3 +11,6 @@
 ## Getting the resulting graphs
 - Run: snakemake --cores 1
 - The graphs can then be found under results/ folder
+
+## Dataset link
+- https://www.kaggle.com/c/uci-wine-quality-dataset
